@@ -17,7 +17,8 @@
 
 (() => {
   "use strict";
-
+  
+  const VERSION = "1.0.1"
   // ─── Config (edit mount selector for tests / CRM sidebar) ───────────────────
   const CHS_MOUNT_SELECTOR = ".mui-11lx99l"; // class on CRM sidebar buttons container
   const CHS_API_URL = "https://crmbet.com/new/api/graphql";
@@ -1799,7 +1800,7 @@
       return `
         <div id="chsWidget" class="chs-widget">
           <div class="chs-header">
-            <h1 class="chs-header__title">CRM Helper</h1>
+            <h1 class="chs-header__title">CRM Helper v${VERSION}</h1>
             <div class="chs-header__right">
               <button type="button" class="chs-header__button chs-button chs-button_light" id="chsWidgetStorage" title="Хранилище">${ICONS.storage}</button>
               <button type="button" class="chs-header__button chs-button chs-button_light" id="chsWidgetRefresh" title="Обновить">${ICONS.refresh}</button>
