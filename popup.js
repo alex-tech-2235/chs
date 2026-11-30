@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         CRM Helper
 // @namespace    crm-helper
-// @version      1.0.2
+// @version      1.0.3
 // @description  CRM Helper widget for crmbet.com
 // @match        https://crmbet.com/*
 // @match        http://crmbet.com/*
