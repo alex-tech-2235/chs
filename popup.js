@@ -682,7 +682,7 @@
         <div class="chs-page chs-page-welcome chs-fade">
           <div class="chs-message-card chs-message-card_info chs-page__profile">
             <p class="chs-page__profile-text">
-              Вы вошли как: <b>${escapeHtml(name || "—")}</b><br />
+              Привет, <b>${escapeHtml(name || "—")}!</b><br />
               Логин: <b>${escapeHtml(login || "—")}</b><br />
               Reddy: <b>${escapeHtml(reddyId || "—")}</b>
             </p>
