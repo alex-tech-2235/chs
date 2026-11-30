@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         CRM Helper
 // @namespace    crm-helper
-// @version      1.0.3
+// @version      1.0.0
 // @description  CRM Helper widget for crmbet.com
 // @match        https://crmbet.com/*
 // @match        http://crmbet.com/*
@@ -17,8 +17,7 @@
 
 (() => {
   "use strict";
-  
-  const VERSION = "1.0.1"
+
   // ─── Config (edit mount selector for tests / CRM sidebar) ───────────────────
   const CHS_MOUNT_SELECTOR = ".mui-11lx99l"; // class on CRM sidebar buttons container
   const CHS_API_URL = "https://crmbet.com/new/api/graphql";
@@ -683,7 +682,7 @@
         <div class="chs-page chs-page-welcome chs-fade">
           <div class="chs-message-card chs-message-card_info chs-page__profile">
             <p class="chs-page__profile-text">
-              Привет, <b>${escapeHtml(name || "—")}!</b><br />
+              Вы вошли как: <b>${escapeHtml(name || "—")}</b><br />
               Логин: <b>${escapeHtml(login || "—")}</b><br />
               Reddy: <b>${escapeHtml(reddyId || "—")}</b>
             </p>
@@ -1800,7 +1799,7 @@
       return `
         <div id="chsWidget" class="chs-widget">
           <div class="chs-header">
-            <h1 class="chs-header__title">CRM Helper v${VERSION}</h1>
+            <h1 class="chs-header__title">CRM Helper</h1>
             <div class="chs-header__right">
               <button type="button" class="chs-header__button chs-button chs-button_light" id="chsWidgetStorage" title="Хранилище">${ICONS.storage}</button>
               <button type="button" class="chs-header__button chs-button chs-button_light" id="chsWidgetRefresh" title="Обновить">${ICONS.refresh}</button>
@@ -1990,9 +1989,6 @@
   display: flex; align-items: flex-start; gap: 8px; border-radius: 8px;
   padding: 10px 14px; font-size: 13px; line-height: 1.4;
 }
-.chs-message-card p,
-.chs-message-card__text,
-.chs-page__profile-text { margin: 0; }
 .chs-message-card_info { color: #0697d8; background: #e1f4fc; }
 .chs-message-card_warn { color: #c62828; background: #ffebee; }
 .chs-message-card_success { color: #2e7d32; background: #e8f5e9; }
